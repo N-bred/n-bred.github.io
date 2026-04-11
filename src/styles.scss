@@ -486,7 +486,8 @@ footer .row {
 	min-height: 786px;
 	position: relative;
 	display: table;
-	background: url(https://picsum.photos/1920/1080) #000 fixed;
+        background-size: cover;
+	background: url(https://picsum.photos/1920/1080) #000 fixed no-repeat;
 }
 .s-home .shadow-overlay {
 	opacity: 0.4;
