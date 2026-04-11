@@ -20,7 +20,7 @@
 			</div>
 		</div>
 		<div class="home-content__scroll align-center full-width">
-			<a href="#!" class="scroll-link"><span>Scroll Down</span></a>
+			<a href="javascript:void(0);" class="scroll-link"><span>Scroll Down</span></a>
 		</div>
 		<div class="home-content__line"></div>
 	</div>
