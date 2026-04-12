@@ -8,12 +8,9 @@
 	}: { projects: GithubResponse; limit: number; showButton?: boolean } = $props();
 
 	let filteredProjects = $derived(projects.slice(0, limit));
-	let style = $derived(
-		showButton ? { n: 2, dist: 'block-1-2', type: '45%' } : { n: 3, dist: 'block-1-3', type: '30%' }
-	);
 </script>
 
-<section id="works" class="s-works">
+<section id="works" class="s-works projects">
 	<div
 		class="intro-wrap"
 		data-sal="slide-right"
@@ -28,9 +25,9 @@
 			</div>
 		</div>
 	</div>
-	<div class="row works-content {style.dist} block-tab-full" style="min-height:1vh">
+	<div class="works-content">
 		{#each filteredProjects as project, i (project.id)}
-			<Card {project} type={style.type} direction={Math.ceil((i + 1) / style.n) % 2} />
+			<Card {project} />
 		{/each}
 	</div>
 	{#if showButton}

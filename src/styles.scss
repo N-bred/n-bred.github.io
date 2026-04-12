@@ -486,7 +486,7 @@ footer .row {
 	min-height: 786px;
 	position: relative;
 	display: table;
-        background-size: cover;
+	background-size: cover;
 	background: url(https://picsum.photos/1920/1080) #000 fixed no-repeat;
 }
 .s-home .shadow-overlay {
@@ -732,13 +732,22 @@ i.fa:hover {
 	padding: 15rem 0 13.5rem;
 	background: #111;
 }
+
 .works-content {
-	max-width: 1160px;
+	max-width: 1200px;
+	margin: 4rem auto;
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+	gap: 40px;
 }
 
-.card {
+.s-works.projects {
+	padding-bottom: 6rem !important;
+	min-height: unset;
+}
+
+.project-card {
 	position: relative;
-	margin: 15px;
 	padding: 0;
 	border-radius: 5px;
 	height: 400px;
@@ -842,11 +851,45 @@ i.fa:hover {
 
 	&.slim {
 		height: 600px;
-		.back-card .card-buttons {
-			flex-direction: column;
-			margin-top: 1.5rem;
-			.btn {
-				margin: 1rem 0 !important;
+	}
+}
+
+@media screen and (max-width: 1200px) {
+	.works-content {
+		margin: 0 auto 4rem;
+		padding: 4rem 2rem 0 2rem;
+	}
+	.project-card.slim {
+		width: 45% !important;
+	}
+}
+
+@media screen and (max-width: 768px) {
+	.works-content {
+		grid-template-columns: repeat(auto-fit, minmax(275px, 1fr));
+		gap: 30px;
+	}
+	.project-card {
+		padding: 0 !important;
+
+		&.slim {
+			height: 400px;
+		}
+
+		.back-card {
+			padding: 0 2rem;
+
+			.card-description {
+				font-size: 1.4rem !important;
+			}
+
+			.card-buttons {
+				flex-direction: column;
+				margin-top: 1.5rem;
+				.btn {
+					width: 100% !important;
+					margin: 1rem 0 !important;
+				}
 			}
 		}
 	}

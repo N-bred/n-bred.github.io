@@ -1,12 +1,11 @@
 <script lang="ts">
-	let { project, type, direction }: { project: GithubProject; type: string; direction: number } = $props();
-	let slideDirection = $derived(direction === 1 ? 'slide-right' : 'slide-left');
+	let { project }: { project: GithubProject } = $props();
 </script>
 
 <div
-	class="card col-block service-item add-top {type === '30%' && 'slim'}"
-	style="width:{type};--background:url(https://raw.githubusercontent.com/N-bred/{project.name}/{project.default_branch}/frontCard.png);"
-	data-sal={slideDirection}
+	class="project-card"
+	style="--background:url(https://raw.githubusercontent.com/N-bred/{project.name}/{project.default_branch}/frontCard.png);"
+	data-sal="slide-left"
 	data-sal-easing="ease-in-out"
 	data-sal-delay="100"
 	data-sal-duration="300"
@@ -25,6 +24,3 @@
 		</div>
 	</div>
 </div>
-
-<style>
-</style>
