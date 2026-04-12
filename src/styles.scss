@@ -502,14 +502,19 @@ footer .row {
 	color: #fff;
 	opacity: 1;
 }
-.s-home {
-	width: 100%;
-	height: 100vh;
-	min-height: 786px;
-	position: relative;
-	display: table;
-	background-size: cover;
-	background: url(https://picsum.photos/1920/1080) #000 fixed no-repeat;
+.s-home, .just-testing {
+	& {
+		background-position: fixed;
+		background-size: cover;
+		background-color: #000;
+		background-image: url(https://picsum.photos/1920/1080);
+		background-repeat: no-repeat;
+		display: table;
+		width: 100%;
+		height: 100vh;
+		min-height: 786px;
+		position: relative;
+	}
 }
 .s-home .shadow-overlay {
 	opacity: 0.4;
