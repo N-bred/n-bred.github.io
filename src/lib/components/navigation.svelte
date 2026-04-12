@@ -4,10 +4,12 @@
 
 	const open = () => {
 		isOpen = true;
+		document.body.classList.add('no-scroll');
 	};
 
 	const close = () => {
 		isOpen = false;
+		document.body.classList.remove('no-scroll');
 	};
 </script>
 
@@ -47,4 +49,5 @@
 	<a href="javascript:void(0);" class="header-menu-toggle black-overlay" onclick={open}
 		><span class="header-menu-text black-overlay">Menu</span><span class="header-menu-icon"></span></a
 	>
+	<div class="invisible-plate {isOpen ? 'active' : ''}" onclick={close} role="tab" tabindex="0"></div>
 </header>
