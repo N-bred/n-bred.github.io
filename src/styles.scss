@@ -502,9 +502,9 @@ footer .row {
 	color: #fff;
 	opacity: 1;
 }
-.s-home, .just-testing {
+.s-home {
 	& {
-		background-position: fixed;
+		background-attachment: fixed;
 		background-size: cover;
 		background-color: #000;
 		background-image: url(https://picsum.photos/1920/1080);
